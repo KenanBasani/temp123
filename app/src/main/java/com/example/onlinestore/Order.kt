@@ -4,9 +4,10 @@ class Order(
     val id: Int,
     val customer: Customer,
     private val items: List<CartItem>,
-    val discountPercent: Double = 0.0
+    val discountPercent: Double = 0.0,
+    initialStatus: OrderStatus = OrderStatus.NEW
 ) {
-    var status: OrderStatus = OrderStatus.NEW
+    var status: OrderStatus = initialStatus
         private set
 
     init {

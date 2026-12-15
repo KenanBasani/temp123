@@ -54,8 +54,17 @@
         <Button
             android:id="@+id/btnDecreaseQty"
             android:layout_width="44dp"
-            android:layout_height="wrap_content"
-            android:text="-" />
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text="-"
+            android:textSize="18sp" />
 
         <TextView
             android:id="@+id/tvQuantity"
@@ -68,8 +77,17 @@
         <Button
             android:id="@+id/btnIncreaseQty"
             android:layout_width="44dp"
-            android:layout_height="wrap_content"
-            android:text="+" />
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text="+"
+            android:textSize="18sp" />
 
         <View
             android:layout_width="0dp"

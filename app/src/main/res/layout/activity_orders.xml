@@ -14,53 +14,22 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tvOrdersTitle"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="8dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:text="Orders"
+            android:textSize="22sp"
+            android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/tvOrdersTitle"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Orders &amp; Report"
-                android:textSize="22sp"
-                android:textStyle="bold" />
-
-            <Button
-                android:id="@+id/btnFullReport"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Full Report" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tvTotalOrders"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="8dp"
-            android:background="#F2F2F2"
-            android:orientation="vertical"
-            android:padding="10dp">
-
-            <TextView
-                android:id="@+id/tvTotalOrders"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Total orders: 0"
-                android:textSize="15sp" />
-
-            <TextView
-                android:id="@+id/tvDeliveredRevenue"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:text="Delivered revenue: 0.00 EUR"
-                android:textSize="15sp"
-                android:textStyle="bold" />
-        </LinearLayout>
+            android:text="Total orders: 0"
+            android:textSize="15sp" />
 
         <View
             android:layout_width="match_parent"
